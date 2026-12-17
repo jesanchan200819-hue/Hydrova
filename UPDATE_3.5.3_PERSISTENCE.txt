@@ -1,0 +1,8 @@
+Hydrova 3.5.3 - Remember sign-in and notifications
+
+This update is based on 3.5.3 (logo), including 3.5.1 push diagnostics and 3.5.2 install behavior. It does not include later theme or Android APK updates.
+Stop Uvicorn. Back up your existing project including .env, hydrova.db and hydrova-buildings (or your configured database paths). Extract this archive into the folder containing main.py, replacing main.py, push_support.py and static/ files. No new dependencies beyond 3.5.3. Restart using the same Python environment. Reload the app once and sign in if necessary. Enable notifications once if not already enabled.
+
+Sessions are remembered on the device and renewed for 30 days when successfully restored. A previously expired session requires a fresh sign-in. A deliberate logout clears the session and disables this device's subscription. Closing the app does not log out. Existing explicit notification consent is restored automatically if the browser permits it. The browser/OS can revoke permission or delete site data. Do not rely on push for critical safety warnings. The backend and HTTPS host must remain available; changing the host changes browser storage and permissions. Push delivery remains best effort. The persisted bearer token is readable by scripts on this origin; use on trusted personal devices, and harden session handling before public production deployment.
+
+Backend tests: 15 passed (push delivery mocked); JS syntax and mocked browser storage/push reconciliation checks passed. No physical device testing or live push delivery verification.

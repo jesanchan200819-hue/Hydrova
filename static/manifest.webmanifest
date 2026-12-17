@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Hydrova \u2013 Smart Water Management",
+  "short_name": "Hydrova",
+  "description": "Water management for apartments, rentals and PGs.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f0f5f6",
+  "theme_color": "#0b3443",
+  "icons": [
+    {
+      "src": "/static/hydrova-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/hydrova-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
